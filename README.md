@@ -1,6 +1,6 @@
 # Python Calculator
 
-An advanced Python calculator with mathematical operations.
+A beginner-friendly Python calculator with mathematical operations.
 
 ## Features
 - Addition
