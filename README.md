@@ -1,6 +1,6 @@
 # Python Calculator
 
-A simple command-line calculator built using Python.
+A beginner-friendly calculator application built with Python.
 
 ## Features
 - Addition
